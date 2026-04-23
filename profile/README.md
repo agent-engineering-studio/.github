@@ -1,5 +1,5 @@
 <picture>
-  <img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/banner-3.png" alt="Agent Engineering Studio — Il laboratorio degli AI Agents" width="100%">
+  <img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/banner-aes.png" alt="Agent Engineering Studio — Il laboratorio degli AI Agents" width="100%">
 </picture>
 
 <h1 align="center">🧪 Agent Engineering Studio</h1>
