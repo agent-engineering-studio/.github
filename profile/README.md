@@ -1,116 +1,139 @@
-<picture>
-  <img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/banner-aes.png" alt="Agent Engineering Studio — Il laboratorio degli AI Agents" width="100%">
-</picture>
+<img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/studio.svg" width="100%" alt="Agent Engineering Studio — Applied AI Research &amp; Open Source Engineering" />
 
-<h1 align="center">🧪 Agent Engineering Studio</h1>
+[Italiano](https://github.com/agent-engineering-studio/.github/blob/main/profile/README.md) · [English](https://github.com/agent-engineering-studio/.github/blob/main/profile/README.en.md) · [Web](https://agentengineering.it/) · [Blog](https://agentengineering.it/blog/) · [Newsletter](https://www.linkedin.com/newsletters/agent-engineering-studio-7445502996655800320/)
 
-<p align="center">
-  <strong>Il laboratorio dove trasformi idee in prototipi di AI agents pronti da testare.</strong><br>
-  Starter kit · Template · Demo end-to-end · Best practice — dal concept alla prima release.
-</p>
+**Agent Engineering Studio** è un laboratorio indipendente di ricerca applicata fondato da [Giuseppe Zileni](https://github.com/gzileni). Sviluppiamo software open source per interrogare documenti, leggere dati ambientali e progettare servizi per i Comuni.
 
-<p align="center">
-  <a href="https://github.com/agent-engineering-studio"><img src="https://img.shields.io/badge/org-agent--engineering--studio-7c3aed?style=for-the-badge&logo=github" alt="GitHub Org"></a>
-  <a href="https://github.com/gzileni"><img src="https://img.shields.io/badge/founder-Giuseppe%20Zileni-0ea5e9?style=for-the-badge&logo=github" alt="Founder"></a>
-  <a href="#"><img src="https://img.shields.io/badge/focus-AI%20Agents-f59e0b?style=for-the-badge&logo=openai&logoColor=white" alt="Focus: AI Agents"></a>
-</p>
+## Da dove iniziare
 
----
+| Progetto | Cosa puoi fare |
+| --- | --- |
+| [Limen](https://github.com/agent-engineering-studio/limen) | Esplora su una mappa le stime di pericolo per frane, alluvioni e incendi in Italia nelle prossime 72 ore. |
+| [Knowledge Graph](https://github.com/agent-engineering-studio/knowledge-graph) | Segui gli esempi di AI che Ragiona per collegare documenti, Neo4j e agenti con GraphRAG e MCP. |
+| [MCP GeoServer](https://github.com/agent-engineering-studio/mcp-geo-server) | Chiedi una mappa in linguaggio naturale e scopri come un agente sceglie i livelli di GeoServer. |
+| [Spazio Comune](https://github.com/agent-engineering-studio/spazio-comune) | Cerca un orario libero e prenota uno spazio comunale con SPID o CIE e pagoPA. |
+| [QuandoPassa](https://github.com/agent-engineering-studio/quandopassa) | Trova la fermata più vicina e stima la posizione dei bus dagli orari GTFS, senza tracciamento GPS. |
+| [AES Inference Lab](https://github.com/agent-engineering-studio/aes-inference-lab) | Confronta latenza e velocità dei modelli sui tuoi server di inferenza. |
 
-## 🎯 Mission
+> Le stime di Limen hanno finalità di ricerca. Per le allerte consulta la Protezione Civile.
 
-> **"Dalla scintilla di un'idea a un agente AI funzionante — nel minor tempo possibile."**
+## Come si collegano i progetti
 
-**Agent Engineering Studio** è uno spazio open-source pensato per chi vuole progettare, costruire e testare AI agents senza partire da zero. Tutto ciò che trovi qui ha un unico obiettivo: **ridurre la distanza tra il concept e la prima release**.
+Tre percorsi di esempio, dalle fonti agli strumenti. Le librerie di dati possono essere usate anche separatamente.
 
----
-
-## 🚀 Cosa trovi in questo spazio
-
-| | Risorsa | Descrizione |
-|---|---|---|
-| 🧩 | **Starter Kit** | Boilerplate pronti all'uso per avviare un progetto di AI agent in pochi minuti — struttura, dipendenze e configurazione già al loro posto. |
-| 📐 | **Template** | Architetture di riferimento e pattern collaudati (ReAct, Plan-and-Execute, Tool-Use, Multi-Agent) con codice documentato e pronto da personalizzare. |
-| 🎬 | **Demo End-to-End** | Progetti completi che mostrano un agent in azione dalla prima chiamata API al deploy, con dati e scenari reali. |
-| 📖 | **Best Practice** | Guide, checklist e lezioni apprese sul campo per gestire prompt engineering, memory, tool integration, testing e osservabilità. |
-| 📚 | **Books & Risorse** | Approfondimenti, reference architecture e materiali di studio per padroneggiare l'agent engineering. |
-
----
-
-## 🏗️ Principi guida
-
-```
- ┌─────────────────────────────────────────────────────────────────┐
- │  1. PROTOTIPA VELOCE  →  Fail fast, learn faster              │
- │  2. CODICE REALE      →  Niente slide-ware, solo codice       │
- │  3. RIPRODUCIBILE     →  Chiunque può clonare ed eseguire     │
- │  4. COMPONIBILE       →  Moduli riutilizzabili tra progetti    │
- │  5. OPEN              →  Contribuisci, forka, migliora        │
- └─────────────────────────────────────────────────────────────────┘
+```mermaid
+flowchart TD
+ R["dpc-radar"] --> C["limen-core"]
+ I["ispra-idrogeo"] --> C
+ C --> L["Limen"]
+ M["limen-ml"] --> L
+ A["limen-agents"] --> L
+ G["GeoServer"] --> S["MCP GeoServer"]
+ T["GTFS"] --> Q["QuandoPassa"]
 ```
 
----
+## Catalogo per area
 
-## 🛠️ Tech Stack di riferimento
+<details>
+<summary><strong>Architettura di Limen</strong></summary>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/Semantic%20Kernel-512BD4?style=flat-square&logo=microsoft&logoColor=white" alt="Semantic Kernel">
-  <img src="https://img.shields.io/badge/AutoGen-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="AutoGen">
-  <img src="https://img.shields.io/badge/Azure%20OpenAI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure OpenAI">
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Azure%20Cosmos%20DB-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Cosmos DB">
-</p>
+| Repository | Funzione |
+| --- | --- |
+| [limen-core](https://github.com/agent-engineering-studio/limen-core) | Incroci tra fonti ambientali |
+| [limen-ml](https://github.com/agent-engineering-studio/limen-ml) | Addestramento, calibrazione e verifica dei modelli di pericolo |
+| [limen-agents](https://github.com/agent-engineering-studio/limen-agents) | Assistenti e integrazioni con modelli linguistici |
+| [limen-common](https://github.com/agent-engineering-studio/limen-common) | Funzioni condivise dalle librerie Limen |
 
----
+</details>
 
-## 🗺️ Roadmap
+<details>
+<summary><strong>Pioggia e fiumi</strong></summary>
 
-- [x] Setup dell'organizzazione e struttura dei repository
-- [ ] Primo starter kit — Single Agent con tool-use
-- [ ] Template Multi-Agent (orchestrator + specialist agents)
-- [ ] Demo end-to-end: RAG Agent con Azure Cosmos DB e vector search
-- [ ] Guida completa: dall'idea al deploy su Azure
-- [ ] Collection di prompt pattern per agents
-- [ ] Framework di testing e valutazione agenti
+| Repository | Funzione |
+| --- | --- |
+| [dpc-radar](https://github.com/agent-engineering-studio/dpc-radar) | Pioggia osservata dai radar della Protezione Civile |
+| [regional-raingauges](https://github.com/agent-engineering-studio/regional-raingauges) | Misure orarie dei pluviometri regionali |
+| [icon2i](https://github.com/agent-engineering-studio/icon2i) | Previsioni di pioggia del modello ICON-2I |
+| [glofas-ewds](https://github.com/agent-engineering-studio/glofas-ewds) | Portate fluviali GloFAS e indice di pericolo incendi |
+| [rainfall-thresholds](https://github.com/agent-engineering-studio/rainfall-thresholds) | Soglie di pioggia associate alle frane |
 
----
+</details>
 
-## 🤝 Contribuire
+<details>
+<summary><strong>Territorio e terremoti</strong></summary>
 
-Le contribuzioni sono benvenute! Che si tratti di un bug fix, un nuovo template o una best practice da condividere:
+| Repository | Funzione |
+| --- | --- |
+| [ispra-idrogeo](https://github.com/agent-engineering-studio/ispra-idrogeo) | Inventario delle frane e mappe di pericolosità idraulica |
+| [egms-client](https://github.com/agent-engineering-studio/egms-client) | Movimenti del suolo rilevati da Copernicus |
+| [ingv-shakemap](https://github.com/agent-engineering-studio/ingv-shakemap) | Terremoti e mappe di scuotimento INGV |
+| [cell-terrain](https://github.com/agent-engineering-studio/cell-terrain) | Pendenza, quota e copertura del suolo per cella |
 
-1. **Forka** il repository che ti interessa
-2. Crea un **branch** per la tua feature (`feat/nome-feature`)
-3. Apri una **Pull Request** con una descrizione chiara
+</details>
 
-> Ogni idea conta. Se hai un pattern che funziona, condividilo con la community.
+<details>
+<summary><strong>Incendi e satelliti</strong></summary>
 
----
+| Repository | Funzione |
+| --- | --- |
+| [fwi-chain](https://github.com/agent-engineering-studio/fwi-chain) | Calcolo del Canadian Fire Weather Index |
+| [effis-client](https://github.com/agent-engineering-studio/effis-client) | Perimetri delle aree bruciate e indici EFFIS |
+| [firms-client](https://github.com/agent-engineering-studio/firms-client) | Rilevazioni satellitari di incendi attivi da NASA FIRMS |
+| [copernicus-ems](https://github.com/agent-engineering-studio/copernicus-ems) | Mappe satellitari delle emergenze |
+| [imageserver-export](https://github.com/agent-engineering-studio/imageserver-export) | Esportazione GeoTIFF da ArcGIS ImageServer |
 
-## 👤 Autore
+</details>
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/gzileni">
-        <img src="https://github.com/gzileni.png" width="120" style="border-radius: 50%;" alt="Giuseppe Zileni"><br>
-        <strong>Giuseppe Zileni</strong>
-      </a><br>
-      <sub>Fondatore & Maintainer</sub><br>
-      <a href="https://github.com/gzileni">
-        <img src="https://img.shields.io/badge/GitHub-gzileni-181717?style=flat-square&logo=github" alt="GitHub">
-      </a>
-    </td>
-  </tr>
-</table>
+<details>
+<summary><strong>Dati e sviluppo</strong></summary>
 
----
+| Repository | Funzione |
+| --- | --- |
+| [open-decision-connectors](https://github.com/agent-engineering-studio/open-decision-connectors) | Accesso a dati aperti italiani ed europei da Python e MCP |
+| [python-package-template](https://github.com/agent-engineering-studio/python-package-template) | Modello di progetto per librerie Python |
 
-<p align="center">
-  <sub>⚡ Built with curiosity, coffee, and a passion for autonomous AI.</sub><br>
-  <sub>© 2025–2026 Agent Engineering Studio — Made in 🇮🇹 Italy</sub>
-</p>
+</details>
+
+<details>
+<summary><strong>Formazione ed etica</strong></summary>
+
+| Repository | Funzione |
+| --- | --- |
+| [ai-fluency](https://github.com/agent-engineering-studio/ai-fluency) | Tecniche di prompting per Claude |
+| [AI-scuola](https://github.com/agent-engineering-studio/AI-scuola) | Attività HTML interattive sull’IA per la classe |
+| [cert-forge](https://github.com/agent-engineering-studio/cert-forge) | Simulazioni di esame per Claude Certified Architect Foundations |
+| [Cantiere Neemia](https://github.com/agent-engineering-studio/cantiere-neemia) | Una skill Claude per valutare le implicazioni etiche dei progetti IA |
+
+</details>
+
+<details>
+<summary><strong>Lo Studio</strong></summary>
+
+| Repository | Funzione |
+| --- | --- |
+| [Sito e blog](https://github.com/agent-engineering-studio/agent-engineering-studio.github.io) | Codice del sito bilingue in Astro |
+| [Profilo GitHub](https://github.com/agent-engineering-studio/.github) | Presentazione e materiali grafici dello Studio |
+
+</details>
+
+## Pubblicazioni
+
+- [AI che Ragiona](https://agentengineering.it/books/knowledge-graph/) · Dal grafo di conoscenza agli agenti, con esempi Python.
+- [Limen](https://limen-docs.agentengineering.it/) · Il libro online sulle fonti e sui metodi del progetto.
+- [Open Data](https://agentengineering.it/opendata/) · Articoli sui dati pubblici, con codice e limiti di utilizzo.
+
+## Priorità e contributi
+
+Le priorità proposte sono confrontare le stime di Limen con gli eventi osservati, rendere ripetibili i test di inferenza e documentare il riuso dei servizi civici in altri Comuni.
+
+Per contribuire, apri una issue nel progetto interessato con un esempio riproducibile, la fonte dei dati e il risultato atteso. Verifica la licenza del singolo repository.
+
+## Fondatore
+
+<img align="right" width="94" alt="Claude Certified Developer — Foundations" src="https://github.com/gzileni/gzileni/raw/main/assets/claude-certified-developer-foundations.png" />
+
+**[Giuseppe Zileni](https://github.com/gzileni)** · AI Solution Architect, Hevolus Innovation<br>
+Claude Certified Developer — Foundations · Anthropic<br>
+[LinkedIn](https://www.linkedin.com/in/gzileni/) · [GitHub](https://github.com/gzileni)
+
+<br clear="right" />
