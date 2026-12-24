@@ -1,90 +1,90 @@
 <img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/studio.svg" width="100%" alt="Agent Engineering Studio — A personal lab for open-source experiments" />
 
-**Italiano** · [English](https://github.com/agent-engineering-studio/.github/blob/main/profile/README.en.md) · [Sito](https://agentengineering.it/) · [Blog](https://agentengineering.it/blog/) · [Open Data](https://agentengineering.it/opendata/) · [Newsletter](https://www.linkedin.com/newsletters/agent-engineering-studio-7445502996655800320/)
+**English** · [Italiano](https://github.com/agent-engineering-studio/.github/blob/main/profile/README.it.md) · [Website](https://agentengineering.it/en/) · [Blog](https://agentengineering.it/en/blog/) · [Open Data](https://agentengineering.it/en/opendata/) · [Newsletter](https://www.linkedin.com/newsletters/agent-engineering-studio-7445502996655800320/)
 
-Sono [Giuseppe Zileni](https://github.com/gzileni) e **Agent Engineering Studio** è il mio laboratorio personale. Qui trasformo dati pubblici e intelligenza artificiale in strumenti aperti che puoi provare, controllare e riusare.
+I’m [Giuseppe Zileni](https://github.com/gzileni) and **Agent Engineering Studio** is my personal lab. Here I turn public data and AI into open tools you can try, check and reuse.
 
-## I progetti
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://agentengineering.it/dpc-radar/"><img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/projects/dpc-radar.jpg" width="100%" alt="dpc-radar" /></a>
-<br><sub>PIOGGIA</sub>
+<br><sub>RAINFALL</sub>
 <br><strong>dpc-radar</strong>
-<br>Quanto è piovuto davvero in un punto d’Italia? Leggi i radar della Protezione Civile da Python e distingui la pioggia misurata da una previsione.
-<br><br><a href="https://agentengineering.it/blog/pioggia-radar-protezione-civile-dpc-radar/">Articolo</a> · <a href="https://github.com/agent-engineering-studio/dpc-radar">Codice</a> · <a href="https://agentengineering.it/dpc-radar/">Sito</a>
+<br>How much did it really rain at a point in Italy? Read the Civil Protection radars from Python and tell measured rain from a forecast.
+<br><br><a href="https://agentengineering.it/en/blog/pioggia-radar-protezione-civile-dpc-radar/">Article</a> · <a href="https://github.com/agent-engineering-studio/dpc-radar">Code</a> · <a href="https://agentengineering.it/dpc-radar/">Website</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://agentengineering.it/ispra-idrogeo/"><img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/projects/ispra-idrogeo.jpg" width="100%" alt="ispra-idrogeo" /></a>
-<br><sub>FRANE E ALLUVIONI</sub>
+<br><sub>LANDSLIDES AND FLOODS</sub>
 <br><strong>ispra-idrogeo</strong>
-<br>Dove sono le frane censite e le aree a pericolo? Consulta i dati ISPRA e scopri quanto sono completi per il tuo Comune.
-<br><br><a href="https://agentengineering.it/blog/frane-pericolo-idrogeologico-ispra-idrogeo/">Articolo</a> · <a href="https://github.com/agent-engineering-studio/ispra-idrogeo">Codice</a> · <a href="https://agentengineering.it/ispra-idrogeo/">Sito</a>
+<br>Where are the recorded landslides and the hazard areas? Explore ISPRA data and check how complete it is for each municipality.
+<br><br><a href="https://agentengineering.it/en/blog/frane-pericolo-idrogeologico-ispra-idrogeo/">Article</a> · <a href="https://github.com/agent-engineering-studio/ispra-idrogeo">Code</a> · <a href="https://agentengineering.it/ispra-idrogeo/">Website</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://agentengineering.it/rainfall-thresholds/"><img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/projects/rainfall-thresholds.jpg" width="100%" alt="rainfall-thresholds" /></a>
-<br><sub>PIOGGIA E FRANE</sub>
+<br><sub>RAINFALL AND LANDSLIDES</sub>
 <br><strong>rainfall-thresholds</strong>
-<br>Quanta pioggia basta per far franare un versante? Confronta la pioggia con le frane del passato e scopri quanto fidarti della soglia.
-<br><br><a href="https://agentengineering.it/blog/soglie-pioggia-frane-rainfall-thresholds/">Articolo</a> · <a href="https://github.com/agent-engineering-studio/rainfall-thresholds">Codice</a> · <a href="https://agentengineering.it/rainfall-thresholds/">Sito</a> · <a href="https://agentengineering.it/rainfall-thresholds/explainer/">Prova nel browser</a>
+<br>How much rain does it take for a slope to give way? Compare rainfall with past landslides and see how far to trust the threshold.
+<br><br><a href="https://agentengineering.it/en/blog/soglie-pioggia-frane-rainfall-thresholds/">Article</a> · <a href="https://github.com/agent-engineering-studio/rainfall-thresholds">Code</a> · <a href="https://agentengineering.it/rainfall-thresholds/">Website</a> · <a href="https://agentengineering.it/rainfall-thresholds/explainer/">Try it in the browser</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://agentengineering.it/quandopassa/"><img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/projects/quandopassa.jpg" width="100%" alt="QuandoPassa" /></a>
-<br><sub>TRASPORTI</sub>
+<br><sub>TRANSPORT</sub>
 <br><strong>QuandoPassa</strong>
-<br>Dov’è il bus? La posizione stimata dall’orario ufficiale, la fermata più vicina e come arrivare, senza GPS a bordo.
-<br><br><a href="https://agentengineering.it/blog/bus-urbano-mappa-senza-gps-quandopassa/">Articolo</a> · <a href="https://github.com/agent-engineering-studio/quandopassa">Codice</a> · <a href="https://agentengineering.it/quandopassa/">Sito</a>
+<br>Where is the bus? Its position estimated from the official timetable, the nearest stop and how to get there, with no GPS on board.
+<br><br><a href="https://agentengineering.it/en/blog/bus-urbano-mappa-senza-gps-quandopassa/">Article</a> · <a href="https://github.com/agent-engineering-studio/quandopassa">Code</a> · <a href="https://agentengineering.it/quandopassa/">Website</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://agentengineering.it/spazio-comune/"><img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/projects/spazio-comune.jpg" width="100%" alt="Spazio Comune" /></a>
-<br><sub>SERVIZI COMUNALI</sub>
+<br><sub>MUNICIPAL SERVICES</sub>
 <br><strong>Spazio Comune</strong>
-<br>Prenotare un impianto comunale in quattro passi. È un prototipo: SPID, CIE e pagoPA sono simulati.
-<br><br><a href="https://agentengineering.it/blog/prenotare-campo-comunale-spid-pagopa-spazio-comune/">Articolo</a> · <a href="https://github.com/agent-engineering-studio/spazio-comune">Codice</a> · <a href="https://agentengineering.it/spazio-comune/">Sito</a>
+<br>Book a municipal facility in four steps. It is a prototype: digital identity and pagoPA payments are simulated.
+<br><br><a href="https://agentengineering.it/en/blog/prenotare-campo-comunale-spid-pagopa-spazio-comune/">Article</a> · <a href="https://github.com/agent-engineering-studio/spazio-comune">Code</a> · <a href="https://agentengineering.it/spazio-comune/">Website</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://agentengineering.it/books/knowledge-graph/"><img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/projects/libro-it.jpg" width="100%" alt="AI che Ragiona" /></a>
-<br><sub>LIBRO E CODICE</sub>
-<br><strong>AI che Ragiona</strong>
-<br>Dal grafo di conoscenza agli agenti: gli esempi in Python del libro, con Neo4j, GraphRAG e MCP.
-<br><br><a href="https://agentengineering.it/books/knowledge-graph/">Il libro</a> · <a href="https://github.com/agent-engineering-studio/knowledge-graph">Codice</a>
+<a href="https://agentengineering.it/en/books/knowledge-graph/"><img src="https://github.com/agent-engineering-studio/.github/raw/main/assets/img/projects/libro-en.jpg" width="100%" alt="AI that Reasons" /></a>
+<br><sub>BOOK AND CODE</sub>
+<br><strong>AI that Reasons</strong>
+<br>From knowledge graphs to agents: the book’s Python examples, with Neo4j, GraphRAG and MCP.
+<br><br><a href="https://agentengineering.it/en/books/knowledge-graph/">The book</a> · <a href="https://github.com/agent-engineering-studio/knowledge-graph">Code</a>
 </td>
 </tr>
 </table>
 
-## Dalla pioggia alle frane
+## From rainfall to landslides
 
-I primi tre progetti rispondono insieme a una domanda: **quanta pioggia basta per far franare un versante?** Ogni puntata della rubrica [Open Data](https://agentengineering.it/opendata/) racconta un pezzo della risposta, e dice anche dove i dati possono ingannare.
+The first three projects answer one question together: **how much rain does it take for a slope to give way?** Each episode of the [Open Data](https://agentengineering.it/en/opendata/) series tells one part of the answer, including where the data can mislead.
 
 ```mermaid
 flowchart LR
- A["dpc-radar<br>quanto è piovuto"] --> C["rainfall-thresholds<br>quanta pioggia basta"]
- B["ispra-idrogeo<br>dove e quando è franato"] --> C
+ A["dpc-radar<br>how much it rained"] --> C["rainfall-thresholds<br>how much rain it takes"]
+ B["ispra-idrogeo<br>where and when it slid"] --> C
 ```
 
 > [!NOTE]
-> Una soglia superata non è un’allerta. Per le allerte ufficiali segui il [bollettino di criticità della Protezione Civile](https://rischi.protezionecivile.gov.it/it/meteo-idro/allertamento/).
+> A threshold exceeded is not an alert. For official alerts, follow the [Italian Civil Protection bulletin](https://rischi.protezionecivile.gov.it/it/meteo-idro/allertamento/).
 
-## Prova subito
+## Try it now
 
-Senza installare niente, [apri il primo notebook in Colab](https://colab.research.google.com/github/agent-engineering-studio/dpc-radar/blob/main/notebooks/01_first_rain_map.ipynb) e disegna la mappa della pioggia di oggi. Oppure installa le tre librerie Python:
+With nothing to install, [open the first notebook in Colab](https://colab.research.google.com/github/agent-engineering-studio/dpc-radar/blob/main/notebooks/01_first_rain_map.ipynb) and draw today’s rain map of Italy. Or install the three Python libraries:
 
 ```bash
 pip install dpc-radar ispra-idrogeo rainfall-thresholds
 ```
 
-## Partecipa
+## Get involved
 
-- **Hai trovato un errore o un dato strano?** Apri una issue nel progetto e racconta cosa hai osservato.
-- **Vuoi contribuire?** Una correzione, un test o una spiegazione più chiara: manda una pull request.
-- **Lavori in un Comune?** QuandoPassa e Spazio Comune sono pensati per il riuso, con licenza EUPL-1.2.
+- **Found a bug or some odd data?** Open an issue in the project and describe what you saw.
+- **Want to contribute?** A fix, a test or a clearer explanation: send a pull request.
+- **Work for a municipality?** QuandoPassa and Spazio Comune are designed for reuse, under the EUPL-1.2 licence.
 
-## Chi sono
+## About me
 
 <img align="right" width="94" alt="Claude Certified Developer — Foundations" src="https://github.com/gzileni/gzileni/raw/main/assets/claude-certified-developer-foundations.png" />
 
@@ -94,4 +94,4 @@ Claude Certified Developer — Foundations · Anthropic<br>
 
 <br clear="right" />
 
-<sub>Dati nelle immagini: Dipartimento della Protezione Civile e ISPRA IdroGEO, CC BY-SA 4.0 · mappe © OpenStreetMap · confini Natural Earth e ISTAT. QuandoPassa e Spazio Comune sono proposte indipendenti, non servizi ufficiali del Comune di Gioia del Colle.</sub>
+<sub>Data in the images: Italian Civil Protection Department and ISPRA IdroGEO, CC BY-SA 4.0 · maps © OpenStreetMap · borders Natural Earth and ISTAT. QuandoPassa and Spazio Comune are independent proposals, not official services of the Municipality of Gioia del Colle.</sub>
